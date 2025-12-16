@@ -1,0 +1,9 @@
+Order_ID,Product,Quantity,Price
+1001,Mobile,2,15000
+1002,Laptop,1,55000
+1003,Headphones,3,2000
+1004,Mobile,1,15000
+1005,Laptop,,55000
+1006,Headphones,2,
+1007,Tablet,1,25000
+1007,Tablet,1,25000
